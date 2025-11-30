@@ -15,7 +15,7 @@ def load_characters(filename):
     characters = load_characters("monsterhigh.csv")# finding the best ways to load the characts from the csv file was created with AI
     characters = []
     group_map = {
-        "Frankie Stein": 1, "Operetta": 1,
+        "Frankie Stein": 1, "Operetta": 1, #are the characters used in the quiz, with assigned group numbers
         "Draculaura": 2, "Kiyomi Haunterly": 2,
         "Lagoona Blue": 3, "Finnegan Wake": 3,
         "Clawdeen": 4, "Cleo de Nile": 4,
@@ -36,7 +36,7 @@ def ask_questions(characters):
     def award(group):
         for c in characters:
             if c.group == group:
-                c.add_score(1)
+                c.add_score(1) #when the user picks answer, the corresponding group recieves a point
     print("Welcome to the Monster High Character Quiz! When selecting your answer please type the corresponding letter\n")
 
     #--------------question 1-------------------
@@ -137,14 +137,14 @@ def ask_questions(characters):
     return characters
 
 def best_match(characters):
-    group_scores = {1:0, 2:0, 3:0, 4:0, 5:0} #finding the highest scoring group
+    group_scores = {1:0, 2:0, 3:0, 4:0, 5:0} #finds the highest scoring group
 
     for c in characters:
         group_scores[c.group] += c.score
     best_group = max(group_scores, key=group_scores.get)
 
     candidates = [c for c in characters if c.group == best_group] #algorithm for finding the character inside that group with the highest score
-    candidates.sort(key=lambda x: x.score, reverse=True)
+    candidates.sort(key=lambda x: x.score, reverse=True)#notme
 
     return candidates[0] #finding the top scoring character
 
@@ -153,11 +153,12 @@ def main():
     characters = ask_questions(characters)
     best = best_match(characters)
 
-    print("\n Your perfect Monster High Match is...")
+    print("\n Your perfect Monster High Match is...")#displays the characters belonging to the winning group
     print(f"{best.name} (Group {best.group})")
     print (f"Personality Score: {best.score}")
 
 if __name__ == "__main__":
-    main()
+    characters = load_characters("monsterhigh.csv")
+    run_quiz(characters)
 
 
