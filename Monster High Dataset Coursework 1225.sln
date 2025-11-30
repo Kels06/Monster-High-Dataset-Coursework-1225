@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Monster High Dataset Coursework 1225", "Monster High Dataset Coursework 1225\Monster High Dataset Coursework 1225.pyproj", "{4E9A1A2A-2EE7-4AED-8A7A-AABF170D552B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E9A1A2A-2EE7-4AED-8A7A-AABF170D552B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E9A1A2A-2EE7-4AED-8A7A-AABF170D552B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85D7E5DF-36C4-4E6B-840B-6DEBA6A6C96C}
+	EndGlobalSection
+EndGlobal
